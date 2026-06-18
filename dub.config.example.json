@@ -1,0 +1,42 @@
+{
+  "languages": {
+    "source": "en",
+    "target": "de"
+  },
+  "openai": {
+    "transcriptionModel": "gpt-4o-transcribe",
+    "responseFormat": "json",
+    "prompt": ""
+  },
+  "elevenlabs": {
+    "ttsModel": "eleven_multilingual_v2",
+    "outputFormat": "mp3_44100_128",
+    "defaultVoiceId": "",
+    "voiceSettings": {
+      "speed": 1,
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.5,
+      "use_speaker_boost": false
+    }
+  },
+  "media": {
+    "backgroundVolume": 1,
+    "minTempo": 0.92,
+    "maxTempo": 1.12,
+    "ffmpegPath": "ffmpeg",
+    "ffprobePath": "ffprobe",
+    "demucsPath": "demucs",
+    "demucsModel": "htdemucs"
+  },
+  "timing": {
+    "maxOverflowMs": 700,
+    "maxAnchorOffsetMs": 450,
+    "targetOccupancyMin": 0.65,
+    "alignmentLossWarning": 0.35
+  },
+  "voiceCloning": {
+    "consentConfirmed": false,
+    "removeBackgroundNoise": false
+  }
+}

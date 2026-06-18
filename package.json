@@ -1,0 +1,19 @@
+{
+  "name": "agent-video-dub",
+  "version": "0.1.0",
+  "description": "Agent-assisted video dubbing pipeline using OpenAI transcription and ElevenLabs voice/TTS APIs.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "init-run": "node --env-file=.env src/cli.js init-run",
+    "transcribe": "node --env-file=.env src/cli.js transcribe",
+    "clone-voice": "node --env-file=.env src/cli.js clone-voice",
+    "render-tts": "node --env-file=.env src/cli.js render-tts",
+    "measure": "node --env-file=.env src/cli.js measure",
+    "assemble": "node --env-file=.env src/cli.js assemble",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
